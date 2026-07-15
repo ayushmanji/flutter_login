@@ -10,6 +10,12 @@ A simple authentication flow built with Flutter as a personal UI project. It inc
 - Create new password screen for updating credentials
 - Responsive layout using Flutter and screen utilities
 
+## App Output
+
+Here is a preview of the app interface:
+
+![App output](1.png)
+
 ## Project structure
 
 - lib/main.dart: app entry point and theme setup
